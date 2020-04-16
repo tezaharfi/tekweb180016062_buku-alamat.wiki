@@ -22,5 +22,32 @@ jika berhasil akan diarahkan ke localhost:4200 untuk mengakses alamat domainnya.
 6. Tambahkan CSS pada file app.component.css dengan kode seperti gambar dibawah ini :
 ![7](https://user-images.githubusercontent.com/62320683/79466169-6b910480-8026-11ea-9085-9a386e7edb8c.PNG)
 7. Tambahkan modul komponen Button pada app.module.ts
+![5](https://user-images.githubusercontent.com/62320683/79465423-8747db00-8025-11ea-9d48-e1c3fd827bd7.PNG)
+8. Tambahkan button pada app.component.html didalam Toolbar
 ![8](https://user-images.githubusercontent.com/62320683/79466271-8f544a80-8026-11ea-8321-479f7575154f.PNG)
+9. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts
+![9a](https://user-images.githubusercontent.com/62320683/79467190-b95a3c80-8027-11ea-8850-c7fefb29c039.PNG)
+![9b](https://user-images.githubusercontent.com/62320683/79467400-f0c8e900-8027-11ea-9b88-54821639095f.PNG)
+10. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu kita perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. Contohnya seperti gambar dibawah ini :
+![10](https://user-images.githubusercontent.com/62320683/79467480-03dbb900-8028-11ea-9cb8-0334fb0436e2.PNG)
+11. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah.
+![11](https://user-images.githubusercontent.com/62320683/79467596-21a91e00-8028-11ea-946e-35e7b4fc2993.PNG)
+12. Membuat List menu List menu merupakan komponen Material Desain untuk menampilkan daftar menu dalam tampilan popup yang muncul setelah sebuah tombol ditekan. Daftar menu yang akan kita tampilkan adalah DETAIL, EDIT, dan DELETE. Untuk lebih detail, lihat referensi pada https://material.angular.io/components/menu/examples. 
+* Tambahkan kode import matmenu pada app.module.ts seperti gambar dibawah ini :
+![12a](https://user-images.githubusercontent.com/62320683/79467656-35ed1b00-8028-11ea-8641-92c0b30c1d32.PNG)
+![12b](https://user-images.githubusercontent.com/62320683/79467786-603ed880-8028-11ea-8cc6-adc5cf7f7d1b.PNG)
+* Kemudian tambahkan Kode yang saya tandai pada gambar dibawah ini , pada app.component.html
+![13](https://user-images.githubusercontent.com/62320683/79468033-a98f2800-8028-11ea-8d32-fb8f0631a133.PNG)
+14. Membuat Dialog Penambahan Alamat, Untuk menambahkan dialog dapat dilakukan dengan cara berikut ini 
+* Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts, adapun contohnya seperti gambar dibawah ini :
+![14](https://user-images.githubusercontent.com/62320683/79468186-d17e8b80-8028-11ea-8afe-4a02cff89e1d.PNG)
+* Kemudian , untuk membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah seperti gambar berikut.
 
+* Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut sepert kode yang saya tendai pada gambar berikut:
+![14b](https://user-images.githubusercontent.com/62320683/79468251-e3f8c500-8028-11ea-9108-fbb02d12e594.PNG)
+* Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut:
+![14c](https://user-images.githubusercontent.com/62320683/79468292-f3780e00-8028-11ea-8da9-56dd608d1cf3.PNG)
+* Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. Seperti gambar berikut :
+![14d](https://user-images.githubusercontent.com/62320683/79468507-34702280-8029-11ea-8ad2-57d703bf79e0.PNG)
+* Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
+![14e](https://user-images.githubusercontent.com/62320683/79468570-481b8900-8029-11ea-936c-dd54f5d2f7fb.PNG)
