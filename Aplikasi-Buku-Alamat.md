@@ -11,6 +11,7 @@ untuk membuat Angular routing yang berfungsi untuk mengatur navigasi halaman.
 ![2](https://user-images.githubusercontent.com/62320683/79456648-139fd100-8019-11ea-94a7-b39475e0c79c.PNG)
 jika berhasil akan diarahkan ke localhost:4200 untuk mengakses alamat domainnya.
 3. Setelah itu sebelum kita melanjutkan llebih jauh dalam pembuatan aplikasi alangkah lebih baik kita memahami struktur file pada Angular. 
+
 ![3](https://user-images.githubusercontent.com/62320683/79457005-ac365100-8019-11ea-8459-335be32efc81.PNG)
 4. Project kali ini kita akan menggunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
 ![4](https://user-images.githubusercontent.com/62320683/79457076-c6702f00-8019-11ea-96ce-0f33fdee80e5.PNG)
