@@ -14,4 +14,13 @@ jika berhasil akan diarahkan ke localhost:4200 untuk mengakses alamat domainnya.
 ![3](https://user-images.githubusercontent.com/62320683/79457005-ac365100-8019-11ea-8459-335be32efc81.PNG)
 4. Project kali ini kita akan menggunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Untuk mengintegrasikan MD kedalam project Angular tulis perintah berikut ini:
 ![4](https://user-images.githubusercontent.com/62320683/79457076-c6702f00-8019-11ea-96ce-0f33fdee80e5.PNG)
-5. 
+5. kemudian memasang komponen UI kedalam aplikasi dengan langkah berikut ini:
+* Memasukkan modul komponen Material Desain kedalam modul app.module.ts Buka file app.module.ts dan import modul material desain seperti pada kode program berikut:
+![5](https://user-images.githubusercontent.com/62320683/79465423-8747db00-8025-11ea-9d48-e1c3fd827bd7.PNG)
+* Modul Toolbar sudah dimasukkan pada tahap pertama. Selanjutnya adalah memasukkan komponen MD kedalam file app.component.html. Hapus semua yang ada pada file tersebut dan ganti dengan komponen toolbar dibawah ini:
+![6](https://user-images.githubusercontent.com/62320683/79465917-210f8800-8026-11ea-876e-daf7618b7973.PNG)
+6. Tambahkan CSS pada file app.component.css dengan kode seperti gambar dibawah ini :
+![7](https://user-images.githubusercontent.com/62320683/79466169-6b910480-8026-11ea-9085-9a386e7edb8c.PNG)
+7. Tambahkan modul komponen Button pada app.module.ts
+![8](https://user-images.githubusercontent.com/62320683/79466271-8f544a80-8026-11ea-8321-479f7575154f.PNG)
+
