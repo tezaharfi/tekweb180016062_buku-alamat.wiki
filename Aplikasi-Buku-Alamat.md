@@ -51,3 +51,7 @@ jika berhasil akan diarahkan ke localhost:4200 untuk mengakses alamat domainnya.
 ![14d](https://user-images.githubusercontent.com/62320683/79468507-34702280-8029-11ea-8ad2-57d703bf79e0.PNG)
 * Menambahkan trigger pada tombol TAMBAH ALAMAT yang ada pada Toolbar. Tombol tersebut digunakan untuk memanggil fungsi buatAlamat() yang sudah dibuat pada proses sebelum ini. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html.
 ![14e](https://user-images.githubusercontent.com/62320683/79468570-481b8900-8029-11ea-936c-dd54f5d2f7fb.PNG)
+15. Membuat Dialog Detail Alamat , untuk membuat dialog detail alamat dapat dibuat sebagai berikut: 
+* Pertama masuk ke terminal lalu memasukkan perintah**__ ng generate component detail-alamat__**, seperti gambar dibawah ini:
+![15](https://user-images.githubusercontent.com/62320683/79679228-4b339680-822e-11ea-8bfc-744d7426d96c.PNG)
+* Kemudian tambahkan kode HTML berikut ini pada detail-alamat.component.html
